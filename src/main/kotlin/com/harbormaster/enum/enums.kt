@@ -149,14 +149,14 @@ enum class DataProviderType {
 // enum BrandSafetyLevel
 // --------------------------------------------
 enum class BrandSafetyLevel {
-    false, Moderate, Strict
+    None, Moderate, Strict
 }
 
 // --------------------------------------------
 // enum ContentRating
 // --------------------------------------------
 enum class ContentRating {
-    G, PG, PG13, R, Mature, Unrated
+    G, PG, PGThirteen, R, Mature, Unrated
 }
 
 // --------------------------------------------
@@ -219,7 +219,7 @@ enum class AccountRole {
 // enum PaymentTerms
 // --------------------------------------------
 enum class PaymentTerms {
-    Prepaid, Net15, Net30, Net60
+    Prepaid, NetFifteen, NetThirty, NetSixty
 }
 
 // --------------------------------------------
