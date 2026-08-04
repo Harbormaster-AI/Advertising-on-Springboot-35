@@ -1,0 +1,18 @@
+AdvertisingonSpringboot35Service:
+  build:
+    image: AdvertisingonSpringboot35
+    dockerfile: Dockerfile_For_Setup
+  cached: true
+  volumes:
+    - ./tmp/code:/code 
+adddocker:
+  build:
+    image: Harbormaster/AdvertisingonSpringboot35
+    dockerfile: Dockerfile_For_CodeShip
+  volumes_from:
+    - AdvertisingonSpringboot35Service
+terraform:
+  build:
+    dockerfile: Dockerfile_For_Terraform
+  volumes_from:
+    - AdvertisingonSpringboot35Service

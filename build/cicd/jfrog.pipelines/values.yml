@@ -1,0 +1,14 @@
+gitRepo:
+  gitProvider: 
+  path: /Advertising-on-Springboot-35
+  TestDBUrl: 
+  TestDBName: AdvertisingonSpringboot35_test_db
+  TestDBPassword: 
+  TestDBDialect: org.hibernate.dialect.MySQL8Dialect 
+  TestDBDriver: com.mysql.cj.jdbc.Driver
+  DockerUserName: tylertravismya
+  DockerPassword: 69cutlass
+  DockerOrgName: theharbormaster
+  DockerRepo: Advertising-on-springboot-35
+  DockerHost: docker.io
+  DockerTag: latest
